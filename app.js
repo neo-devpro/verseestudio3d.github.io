@@ -5,7 +5,8 @@ const services=[
 ['Impressão em Resina','Detalhes finos e acabamento superior para miniaturas, joias e aplicações odontológicas.','<path d="m3 8 4-5h10l4 5-9 13zM3 8h18M7 3l5 18 5-18"/>'],
 ['Brindes Corporativos','Troféus, placas, mascotes e peças promocionais com a identidade da sua empresa ou evento.','<path d="M8 3h8v7a4 4 0 0 1-8 0zM8 5H4v3a4 4 0 0 0 4 4M16 5h4v3a4 4 0 0 1-4 4M12 14v5M8 21h8M10 19h4"/>'],
 ['Peças de Reposição','Reconstrução por engenharia reversa para aquela peça que quebrou e você não encontra no mercado.','<path d="M14 6a5 5 0 0 0-6 6l-5 5a2.1 2.1 0 0 0 3 3l5-5a5 5 0 0 0 7-6l-3 3-3-3 3-3z"/>'],
-['Prototipagem Rápida','Teste encaixes, valide conceitos e refine seu produto antes da produção. Consulte prazos expressos.','<path d="m13 2-9 12h7l-1 8 10-13h-7z"/>']
+['Prototipagem Rápida','Teste encaixes, valide conceitos e refine seu produto antes da produção. Consulte prazos expressos.','<path d="m13 2-9 12h7l-1 8 10-13h-7z"/>'],
+['Escaneamento 3D','Digitalizamos a forma de peças e objetos para usar como referência em modelagem e reprodução. Para avaliar o projeto, envie fotos, medidas aproximadas e conte para que você vai usar o modelo.','<path d="M8 3H3v5m13-5h5v5M3 16v5h5m13-5v5h-5M3 12h18m-13 3h8"/>']
 ];
 document.querySelector('#services').innerHTML=services.map((s,i)=>`<article class="service"><div class="service-top"><svg viewBox="0 0 24 24" aria-hidden="true">${s[2]}</svg><span>0${i+1}</span></div><h3>${s[0]}</h3><p>${s[1]}</p></article>`).join('');
 const categories=['Todos','Brindes & Troféus','Decoração & Design','Peças Funcionais','Modelagem & Prototipagem','Miniaturas & Esculturas'];
